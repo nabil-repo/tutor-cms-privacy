@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-12-12  
 **Package / Bundle ID:** `com.nabil.tutorcms`  
-**Contact:** See the developer support email listed on the Google Play Store listing.
+**Contact:** nabil.aaaman@gmail.com
 
 ## 1. 100% Offline-First, Zero-Backend Architecture
 
